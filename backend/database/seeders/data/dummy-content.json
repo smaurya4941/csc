@@ -1,0 +1,1576 @@
+{
+  "settings": {
+    "site_name": "Prachaar",
+    "tagline": "Documentation and business registration assistance",
+    "logo": null,
+    "favicon": null,
+    "is_demo": true,
+    "phones": [],
+    "whatsapp_number": null,
+    "email": "hello@prachaar.example",
+    "address": "Sample office address · Sample city",
+    "working_hours": "Mon–Sat, 9:00 AM–7:00 PM (sample)",
+    "map_url": null,
+    "social_links": [],
+    "hero_headline": "GST, business registration & citizen documents — done right.",
+    "hero_description": "From starting your business to managing everyday paperwork, get clear guidance, transparent sample pricing and personalised assistance in one place.",
+    "hero_trust_items": [
+      "Clear document guidance",
+      "Transparent pricing",
+      "Helpful support"
+    ],
+    "home_steps": [
+      {
+        "title": "Send an inquiry",
+        "description": "Choose a service and tell us how we can help."
+      },
+      {
+        "title": "Get your checklist",
+        "description": "We confirm the documents and the cost before proceeding."
+      },
+      {
+        "title": "We guide you",
+        "description": "Our team assists with the agreed documentation process."
+      },
+      {
+        "title": "Receive an update",
+        "description": "Stay informed about the next steps."
+      }
+    ],
+    "statistics": [
+      {
+        "value": "2,500+",
+        "label": "Customers assisted"
+      },
+      {
+        "value": "13+",
+        "label": "Services offered"
+      },
+      {
+        "value": "8+",
+        "label": "Years of experience"
+      },
+      {
+        "value": "4.9/5",
+        "label": "Customer rating"
+      }
+    ],
+    "testimonials": [
+      {
+        "quote": "The sample document checklist made it easier to understand what I needed for registration.",
+        "display_name": "Sample customer 1",
+        "role": "Retail business owner",
+        "rating": 5
+      },
+      {
+        "quote": "The process was explained clearly and the team was helpful.",
+        "display_name": "Sample customer 2",
+        "role": "Small business owner",
+        "rating": 5
+      },
+      {
+        "quote": "I knew which steps to follow for my personal documentation.",
+        "display_name": "Sample customer 3",
+        "role": "Citizen documentation customer",
+        "rating": 5
+      }
+    ],
+    "about_story": "Prachaar brings citizen documentation and business registration assistance together in one place. Our aim is to make paperwork more approachable through clear guidance and straightforward communication. This company description is sample content for the website preview.",
+    "about_mission": "Help individuals and businesses understand documentation requirements, prepare for their service and know what to expect at every step.",
+    "about_values": [
+      {
+        "title": "Clarity",
+        "description": "Simple explanations, practical checklists and transparent pricing."
+      },
+      {
+        "title": "Care",
+        "description": "Respectful assistance and clear communication."
+      },
+      {
+        "title": "Responsibility",
+        "description": "Handle inquiries carefully and protect personal information."
+      }
+    ],
+    "team": [
+      {
+        "display_name": "Sample service advisor",
+        "role": "Citizen services",
+        "description": "Guides customers on personal documentation inquiries."
+      },
+      {
+        "display_name": "Sample business advisor",
+        "role": "Business services",
+        "description": "Assists with business registration and GST inquiries."
+      }
+    ],
+    "credentials": [],
+    "footer_text": "Your partner for citizen documentation and business registration assistance.",
+    "disclaimer_text": "Prachaar is a private documentation assistance service, independent of government bodies. All content and prices shown are dummy examples.",
+    "default_title_template": "{title} | Prachaar",
+    "default_meta_description": "Explore Prachaar's citizen documentation and business registration assistance services.",
+    "default_share_image": null,
+    "page_seo": {
+      "home": {
+        "title": null,
+        "description": null
+      },
+      "services": {
+        "title": null,
+        "description": null
+      },
+      "about": {
+        "title": null,
+        "description": null
+      },
+      "contact": {
+        "title": null,
+        "description": null
+      },
+      "blog": {
+        "title": null,
+        "description": null
+      },
+      "faqs": {
+        "title": null,
+        "description": null
+      }
+    },
+    "allow_indexing": false,
+    "sitemap_enabled": true,
+    "privacy_policy_version": 1,
+    "updated_at": "2026-12-19T00:00:00Z"
+  },
+  "categories": [
+    {
+      "id": 1,
+      "name": "GST Services",
+      "slug": "gst-services",
+      "path": "/services/gst-services",
+      "description": "GST registration, filing and amendment assistance.",
+      "icon_key": "receipt",
+      "image": null,
+      "is_featured": true,
+      "sort_order": 1,
+      "seo": {
+        "title": null,
+        "description": null
+      },
+      "updated_at": "2026-12-19T00:00:00Z"
+    },
+    {
+      "id": 2,
+      "name": "Business Registration",
+      "slug": "business-registration",
+      "path": "/services/business-registration",
+      "description": "Guidance for registering and running your business.",
+      "icon_key": "briefcase",
+      "image": null,
+      "is_featured": true,
+      "sort_order": 2,
+      "seo": {
+        "title": null,
+        "description": null
+      },
+      "updated_at": "2026-12-19T00:00:00Z"
+    },
+    {
+      "id": 3,
+      "name": "Citizen Documentation",
+      "slug": "citizen-documentation",
+      "path": "/services/citizen-documentation",
+      "description": "Support with everyday personal documentation.",
+      "icon_key": "id",
+      "image": null,
+      "is_featured": false,
+      "sort_order": 3,
+      "seo": {
+        "title": null,
+        "description": null
+      },
+      "updated_at": "2026-12-19T00:00:00Z"
+    },
+    {
+      "id": 4,
+      "name": "Travel",
+      "slug": "travel",
+      "path": "/services/travel",
+      "description": "Railway ticket booking assistance.",
+      "icon_key": "train",
+      "image": null,
+      "is_featured": false,
+      "sort_order": 4,
+      "seo": {
+        "title": null,
+        "description": null
+      },
+      "updated_at": "2026-12-19T00:00:00Z"
+    },
+    {
+      "id": 5,
+      "name": "Other Government Services",
+      "slug": "other-government-services",
+      "path": "/services/other-government-services",
+      "description": "Ask us about other documentation requirements.",
+      "icon_key": "file",
+      "image": null,
+      "is_featured": false,
+      "sort_order": 5,
+      "seo": {
+        "title": null,
+        "description": null
+      },
+      "updated_at": "2026-12-19T00:00:00Z"
+    }
+  ],
+  "services": [
+    {
+      "id": 1,
+      "name": "GST Registration",
+      "slug": "gst-registration",
+      "path": "/services/gst-services/gst-registration",
+      "category": {
+        "id": 1,
+        "name": "GST Services",
+        "slug": "gst-services",
+        "path": "/services/gst-services"
+      },
+      "short_description": "Get guidance for registering your business and preparing the required information.",
+      "icon_key": "receipt",
+      "price": {
+        "type": "starting_from",
+        "amount": "999.00",
+        "currency": "INR",
+        "unit": null,
+        "note": "Illustrative assistance fee. Government charges, if applicable, are separate."
+      },
+      "turnaround": "Sample: 3–7 working days",
+      "is_featured": true,
+      "sort_order": 1,
+      "seo": {
+        "title": null,
+        "description": null
+      },
+      "updated_at": "2026-12-19T00:00:00Z",
+      "description": "Get guidance for registering your business and preparing the required information.\n\nPrachaar will explain the relevant steps, confirm the documents needed and guide you through the process. This is sample service information for the website preview; the final requirements and fees will be confirmed by the team.",
+      "steps": [
+        {
+          "id": 11,
+          "title": "Tell us what you need",
+          "description": "Share a brief inquiry so we can understand your request.",
+          "sort_order": 1
+        },
+        {
+          "id": 12,
+          "title": "Confirm documents and price",
+          "description": "Our team will explain the sample checklist and confirm what is required.",
+          "sort_order": 2
+        },
+        {
+          "id": 13,
+          "title": "Get assistance",
+          "description": "The team helps you through the agreed process and explains the next steps.",
+          "sort_order": 3
+        }
+      ],
+      "required_documents": [
+        {
+          "id": 11,
+          "name": "Business details",
+          "note": null,
+          "group_name": null,
+          "sort_order": 1
+        },
+        {
+          "id": 12,
+          "name": "Business address proof",
+          "note": null,
+          "group_name": null,
+          "sort_order": 2
+        },
+        {
+          "id": 13,
+          "name": "Applicant identity and address proof",
+          "note": null,
+          "group_name": null,
+          "sort_order": 3
+        }
+      ],
+      "related_service_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": 2,
+      "name": "GST Return Filing",
+      "slug": "gst-return-filing",
+      "path": "/services/gst-services/gst-return-filing",
+      "category": {
+        "id": 1,
+        "name": "GST Services",
+        "slug": "gst-services",
+        "path": "/services/gst-services"
+      },
+      "short_description": "Get assistance with preparing your periodic GST returns.",
+      "icon_key": "chart",
+      "price": {
+        "type": "fixed",
+        "amount": "499.00",
+        "currency": "INR",
+        "unit": "per return",
+        "note": "Illustrative assistance fee. Government charges, if applicable, are separate."
+      },
+      "turnaround": "Sample: 2–3 working days",
+      "is_featured": true,
+      "sort_order": 2,
+      "seo": {
+        "title": null,
+        "description": null
+      },
+      "updated_at": "2026-12-19T00:00:00Z",
+      "description": "Get assistance with preparing your periodic GST returns.\n\nPrachaar will explain the relevant steps, confirm the documents needed and guide you through the process. This is sample service information for the website preview; the final requirements and fees will be confirmed by the team.",
+      "steps": [
+        {
+          "id": 21,
+          "title": "Tell us what you need",
+          "description": "Share a brief inquiry so we can understand your request.",
+          "sort_order": 1
+        },
+        {
+          "id": 22,
+          "title": "Confirm documents and price",
+          "description": "Our team will explain the sample checklist and confirm what is required.",
+          "sort_order": 2
+        },
+        {
+          "id": 23,
+          "title": "Get assistance",
+          "description": "The team helps you through the agreed process and explains the next steps.",
+          "sort_order": 3
+        }
+      ],
+      "required_documents": [
+        {
+          "id": 21,
+          "name": "GST registration details",
+          "note": null,
+          "group_name": null,
+          "sort_order": 1
+        },
+        {
+          "id": 22,
+          "name": "Sales and purchase records",
+          "note": null,
+          "group_name": null,
+          "sort_order": 2
+        },
+        {
+          "id": 23,
+          "name": "Relevant transaction summaries",
+          "note": null,
+          "group_name": null,
+          "sort_order": 3
+        }
+      ],
+      "related_service_ids": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": 3,
+      "name": "GST Correction",
+      "slug": "gst-correction",
+      "path": "/services/gst-services/gst-correction",
+      "category": {
+        "id": 1,
+        "name": "GST Services",
+        "slug": "gst-services",
+        "path": "/services/gst-services"
+      },
+      "short_description": "Guidance for updating your GST registration information.",
+      "icon_key": "edit",
+      "price": {
+        "type": "starting_from",
+        "amount": "699.00",
+        "currency": "INR",
+        "unit": null,
+        "note": "Illustrative assistance fee. Government charges, if applicable, are separate."
+      },
+      "turnaround": "Sample: 3–5 working days",
+      "is_featured": true,
+      "sort_order": 3,
+      "seo": {
+        "title": null,
+        "description": null
+      },
+      "updated_at": "2026-12-19T00:00:00Z",
+      "description": "Guidance for updating your GST registration information.\n\nPrachaar will explain the relevant steps, confirm the documents needed and guide you through the process. This is sample service information for the website preview; the final requirements and fees will be confirmed by the team.",
+      "steps": [
+        {
+          "id": 31,
+          "title": "Tell us what you need",
+          "description": "Share a brief inquiry so we can understand your request.",
+          "sort_order": 1
+        },
+        {
+          "id": 32,
+          "title": "Confirm documents and price",
+          "description": "Our team will explain the sample checklist and confirm what is required.",
+          "sort_order": 2
+        },
+        {
+          "id": 33,
+          "title": "Get assistance",
+          "description": "The team helps you through the agreed process and explains the next steps.",
+          "sort_order": 3
+        }
+      ],
+      "required_documents": [
+        {
+          "id": 31,
+          "name": "Existing registration details",
+          "note": null,
+          "group_name": null,
+          "sort_order": 1
+        },
+        {
+          "id": 32,
+          "name": "Proof supporting the requested change",
+          "note": null,
+          "group_name": null,
+          "sort_order": 2
+        },
+        {
+          "id": 33,
+          "name": "Updated business information",
+          "note": null,
+          "group_name": null,
+          "sort_order": 3
+        }
+      ],
+      "related_service_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": 4,
+      "name": "MSME Registration",
+      "slug": "msme-registration",
+      "path": "/services/business-registration/msme-registration",
+      "category": {
+        "id": 2,
+        "name": "Business Registration",
+        "slug": "business-registration",
+        "path": "/services/business-registration"
+      },
+      "short_description": "Understand the steps to register your micro, small or medium enterprise.",
+      "icon_key": "factory",
+      "price": {
+        "type": "starting_from",
+        "amount": "599.00",
+        "currency": "INR",
+        "unit": null,
+        "note": "Illustrative assistance fee. Government charges, if applicable, are separate."
+      },
+      "turnaround": "Sample: 2–4 working days",
+      "is_featured": true,
+      "sort_order": 4,
+      "seo": {
+        "title": null,
+        "description": null
+      },
+      "updated_at": "2026-12-19T00:00:00Z",
+      "description": "Understand the steps to register your micro, small or medium enterprise.\n\nPrachaar will explain the relevant steps, confirm the documents needed and guide you through the process. This is sample service information for the website preview; the final requirements and fees will be confirmed by the team.",
+      "steps": [
+        {
+          "id": 41,
+          "title": "Tell us what you need",
+          "description": "Share a brief inquiry so we can understand your request.",
+          "sort_order": 1
+        },
+        {
+          "id": 42,
+          "title": "Confirm documents and price",
+          "description": "Our team will explain the sample checklist and confirm what is required.",
+          "sort_order": 2
+        },
+        {
+          "id": 43,
+          "title": "Get assistance",
+          "description": "The team helps you through the agreed process and explains the next steps.",
+          "sort_order": 3
+        }
+      ],
+      "required_documents": [
+        {
+          "id": 41,
+          "name": "Business name and activity",
+          "note": null,
+          "group_name": null,
+          "sort_order": 1
+        },
+        {
+          "id": 42,
+          "name": "Business contact details",
+          "note": null,
+          "group_name": null,
+          "sort_order": 2
+        },
+        {
+          "id": 43,
+          "name": "Applicant identity proof",
+          "note": null,
+          "group_name": null,
+          "sort_order": 3
+        }
+      ],
+      "related_service_ids": [
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 5,
+      "name": "FSSAI Registration",
+      "slug": "fssai-registration",
+      "path": "/services/business-registration/fssai-registration",
+      "category": {
+        "id": 2,
+        "name": "Business Registration",
+        "slug": "business-registration",
+        "path": "/services/business-registration"
+      },
+      "short_description": "Documentation guidance for food businesses and licensing requirements.",
+      "icon_key": "food",
+      "price": {
+        "type": "starting_from",
+        "amount": "1499.00",
+        "currency": "INR",
+        "unit": null,
+        "note": "Illustrative assistance fee. Government charges, if applicable, are separate."
+      },
+      "turnaround": "Sample: 5–10 working days",
+      "is_featured": true,
+      "sort_order": 5,
+      "seo": {
+        "title": null,
+        "description": null
+      },
+      "updated_at": "2026-12-19T00:00:00Z",
+      "description": "Documentation guidance for food businesses and licensing requirements.\n\nPrachaar will explain the relevant steps, confirm the documents needed and guide you through the process. This is sample service information for the website preview; the final requirements and fees will be confirmed by the team.",
+      "steps": [
+        {
+          "id": 51,
+          "title": "Tell us what you need",
+          "description": "Share a brief inquiry so we can understand your request.",
+          "sort_order": 1
+        },
+        {
+          "id": 52,
+          "title": "Confirm documents and price",
+          "description": "Our team will explain the sample checklist and confirm what is required.",
+          "sort_order": 2
+        },
+        {
+          "id": 53,
+          "title": "Get assistance",
+          "description": "The team helps you through the agreed process and explains the next steps.",
+          "sort_order": 3
+        }
+      ],
+      "required_documents": [
+        {
+          "id": 51,
+          "name": "Food business details",
+          "note": null,
+          "group_name": null,
+          "sort_order": 1
+        },
+        {
+          "id": 52,
+          "name": "Premises address proof",
+          "note": null,
+          "group_name": null,
+          "sort_order": 2
+        },
+        {
+          "id": 53,
+          "name": "Business activity description",
+          "note": null,
+          "group_name": null,
+          "sort_order": 3
+        }
+      ],
+      "related_service_ids": [
+        4,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Shop Registration",
+      "slug": "shop-registration",
+      "path": "/services/business-registration/shop-registration",
+      "category": {
+        "id": 2,
+        "name": "Business Registration",
+        "slug": "business-registration",
+        "path": "/services/business-registration"
+      },
+      "short_description": "Assistance with preparing shop and establishment registration documents.",
+      "icon_key": "shop",
+      "price": {
+        "type": "starting_from",
+        "amount": "799.00",
+        "currency": "INR",
+        "unit": null,
+        "note": "Illustrative assistance fee. Government charges, if applicable, are separate."
+      },
+      "turnaround": "Sample: 3–7 working days",
+      "is_featured": true,
+      "sort_order": 6,
+      "seo": {
+        "title": null,
+        "description": null
+      },
+      "updated_at": "2026-12-19T00:00:00Z",
+      "description": "Assistance with preparing shop and establishment registration documents.\n\nPrachaar will explain the relevant steps, confirm the documents needed and guide you through the process. This is sample service information for the website preview; the final requirements and fees will be confirmed by the team.",
+      "steps": [
+        {
+          "id": 61,
+          "title": "Tell us what you need",
+          "description": "Share a brief inquiry so we can understand your request.",
+          "sort_order": 1
+        },
+        {
+          "id": 62,
+          "title": "Confirm documents and price",
+          "description": "Our team will explain the sample checklist and confirm what is required.",
+          "sort_order": 2
+        },
+        {
+          "id": 63,
+          "title": "Get assistance",
+          "description": "The team helps you through the agreed process and explains the next steps.",
+          "sort_order": 3
+        }
+      ],
+      "required_documents": [
+        {
+          "id": 61,
+          "name": "Shop address proof",
+          "note": null,
+          "group_name": null,
+          "sort_order": 1
+        },
+        {
+          "id": 62,
+          "name": "Business owner details",
+          "note": null,
+          "group_name": null,
+          "sort_order": 2
+        },
+        {
+          "id": 63,
+          "name": "Business activity information",
+          "note": null,
+          "group_name": null,
+          "sort_order": 3
+        }
+      ],
+      "related_service_ids": [
+        4,
+        5,
+        7
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Trade Licence",
+      "slug": "trade-licence",
+      "path": "/services/business-registration/trade-licence",
+      "category": {
+        "id": 2,
+        "name": "Business Registration",
+        "slug": "business-registration",
+        "path": "/services/business-registration"
+      },
+      "short_description": "Get help understanding local trade licence documentation.",
+      "icon_key": "briefcase",
+      "price": {
+        "type": "contact_us",
+        "amount": null,
+        "currency": "INR",
+        "unit": null,
+        "note": "Illustrative assistance fee. Government charges, if applicable, are separate."
+      },
+      "turnaround": null,
+      "is_featured": true,
+      "sort_order": 7,
+      "seo": {
+        "title": null,
+        "description": null
+      },
+      "updated_at": "2026-12-19T00:00:00Z",
+      "description": "Get help understanding local trade licence documentation.\n\nPrachaar will explain the relevant steps, confirm the documents needed and guide you through the process. This is sample service information for the website preview; the final requirements and fees will be confirmed by the team.",
+      "steps": [
+        {
+          "id": 71,
+          "title": "Tell us what you need",
+          "description": "Share a brief inquiry so we can understand your request.",
+          "sort_order": 1
+        },
+        {
+          "id": 72,
+          "title": "Confirm documents and price",
+          "description": "Our team will explain the sample checklist and confirm what is required.",
+          "sort_order": 2
+        },
+        {
+          "id": 73,
+          "title": "Get assistance",
+          "description": "The team helps you through the agreed process and explains the next steps.",
+          "sort_order": 3
+        }
+      ],
+      "required_documents": [
+        {
+          "id": 71,
+          "name": "Business address proof",
+          "note": null,
+          "group_name": null,
+          "sort_order": 1
+        },
+        {
+          "id": 72,
+          "name": "Nature of trade",
+          "note": null,
+          "group_name": null,
+          "sort_order": 2
+        },
+        {
+          "id": 73,
+          "name": "Existing registration information",
+          "note": null,
+          "group_name": null,
+          "sort_order": 3
+        }
+      ],
+      "related_service_ids": [
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Aadhaar Services",
+      "slug": "aadhaar-services",
+      "path": "/services/citizen-documentation/aadhaar-services",
+      "category": {
+        "id": 3,
+        "name": "Citizen Documentation",
+        "slug": "citizen-documentation",
+        "path": "/services/citizen-documentation"
+      },
+      "short_description": "Guidance for enrolment and updating personal records.",
+      "icon_key": "id",
+      "price": {
+        "type": "contact_us",
+        "amount": null,
+        "currency": "INR",
+        "unit": null,
+        "note": "Illustrative assistance fee. Government charges, if applicable, are separate."
+      },
+      "turnaround": null,
+      "is_featured": false,
+      "sort_order": 8,
+      "seo": {
+        "title": null,
+        "description": null
+      },
+      "updated_at": "2026-12-19T00:00:00Z",
+      "description": "Guidance for enrolment and updating personal records.\n\nPrachaar will explain the relevant steps, confirm the documents needed and guide you through the process. This is sample service information for the website preview; the final requirements and fees will be confirmed by the team.",
+      "steps": [
+        {
+          "id": 81,
+          "title": "Tell us what you need",
+          "description": "Share a brief inquiry so we can understand your request.",
+          "sort_order": 1
+        },
+        {
+          "id": 82,
+          "title": "Confirm documents and price",
+          "description": "Our team will explain the sample checklist and confirm what is required.",
+          "sort_order": 2
+        },
+        {
+          "id": 83,
+          "title": "Get assistance",
+          "description": "The team helps you through the agreed process and explains the next steps.",
+          "sort_order": 3
+        }
+      ],
+      "required_documents": [
+        {
+          "id": 81,
+          "name": "Identity proof",
+          "note": null,
+          "group_name": null,
+          "sort_order": 1
+        },
+        {
+          "id": 82,
+          "name": "Address proof",
+          "note": null,
+          "group_name": null,
+          "sort_order": 2
+        },
+        {
+          "id": 83,
+          "name": "Details of requested update",
+          "note": null,
+          "group_name": null,
+          "sort_order": 3
+        }
+      ],
+      "related_service_ids": [
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "id": 9,
+      "name": "PAN Card",
+      "slug": "pan-card",
+      "path": "/services/citizen-documentation/pan-card",
+      "category": {
+        "id": 3,
+        "name": "Citizen Documentation",
+        "slug": "citizen-documentation",
+        "path": "/services/citizen-documentation"
+      },
+      "short_description": "Support with new PAN requests and corrections.",
+      "icon_key": "card",
+      "price": {
+        "type": "starting_from",
+        "amount": "249.00",
+        "currency": "INR",
+        "unit": null,
+        "note": "Illustrative assistance fee. Government charges, if applicable, are separate."
+      },
+      "turnaround": null,
+      "is_featured": false,
+      "sort_order": 9,
+      "seo": {
+        "title": null,
+        "description": null
+      },
+      "updated_at": "2026-12-19T00:00:00Z",
+      "description": "Support with new PAN requests and corrections.\n\nPrachaar will explain the relevant steps, confirm the documents needed and guide you through the process. This is sample service information for the website preview; the final requirements and fees will be confirmed by the team.",
+      "steps": [
+        {
+          "id": 91,
+          "title": "Tell us what you need",
+          "description": "Share a brief inquiry so we can understand your request.",
+          "sort_order": 1
+        },
+        {
+          "id": 92,
+          "title": "Confirm documents and price",
+          "description": "Our team will explain the sample checklist and confirm what is required.",
+          "sort_order": 2
+        },
+        {
+          "id": 93,
+          "title": "Get assistance",
+          "description": "The team helps you through the agreed process and explains the next steps.",
+          "sort_order": 3
+        }
+      ],
+      "required_documents": [
+        {
+          "id": 91,
+          "name": "Identity proof",
+          "note": null,
+          "group_name": null,
+          "sort_order": 1
+        },
+        {
+          "id": 92,
+          "name": "Address proof",
+          "note": null,
+          "group_name": null,
+          "sort_order": 2
+        },
+        {
+          "id": 93,
+          "name": "Date of birth proof",
+          "note": null,
+          "group_name": null,
+          "sort_order": 3
+        }
+      ],
+      "related_service_ids": [
+        8,
+        10,
+        11
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Voter ID",
+      "slug": "voter-id",
+      "path": "/services/citizen-documentation/voter-id",
+      "category": {
+        "id": 3,
+        "name": "Citizen Documentation",
+        "slug": "citizen-documentation",
+        "path": "/services/citizen-documentation"
+      },
+      "short_description": "Guidance for registration or updates to voter information.",
+      "icon_key": "vote",
+      "price": {
+        "type": "contact_us",
+        "amount": null,
+        "currency": "INR",
+        "unit": null,
+        "note": "Illustrative assistance fee. Government charges, if applicable, are separate."
+      },
+      "turnaround": null,
+      "is_featured": false,
+      "sort_order": 10,
+      "seo": {
+        "title": null,
+        "description": null
+      },
+      "updated_at": "2026-12-19T00:00:00Z",
+      "description": "Guidance for registration or updates to voter information.\n\nPrachaar will explain the relevant steps, confirm the documents needed and guide you through the process. This is sample service information for the website preview; the final requirements and fees will be confirmed by the team.",
+      "steps": [
+        {
+          "id": 101,
+          "title": "Tell us what you need",
+          "description": "Share a brief inquiry so we can understand your request.",
+          "sort_order": 1
+        },
+        {
+          "id": 102,
+          "title": "Confirm documents and price",
+          "description": "Our team will explain the sample checklist and confirm what is required.",
+          "sort_order": 2
+        },
+        {
+          "id": 103,
+          "title": "Get assistance",
+          "description": "The team helps you through the agreed process and explains the next steps.",
+          "sort_order": 3
+        }
+      ],
+      "required_documents": [
+        {
+          "id": 101,
+          "name": "Identity proof",
+          "note": null,
+          "group_name": null,
+          "sort_order": 1
+        },
+        {
+          "id": 102,
+          "name": "Address proof",
+          "note": null,
+          "group_name": null,
+          "sort_order": 2
+        },
+        {
+          "id": 103,
+          "name": "Age proof",
+          "note": null,
+          "group_name": null,
+          "sort_order": 3
+        }
+      ],
+      "related_service_ids": [
+        8,
+        9,
+        11
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Ration Card",
+      "slug": "ration-card",
+      "path": "/services/citizen-documentation/ration-card",
+      "category": {
+        "id": 3,
+        "name": "Citizen Documentation",
+        "slug": "citizen-documentation",
+        "path": "/services/citizen-documentation"
+      },
+      "short_description": "Assistance with understanding ration card documentation.",
+      "icon_key": "basket",
+      "price": {
+        "type": "contact_us",
+        "amount": null,
+        "currency": "INR",
+        "unit": null,
+        "note": "Illustrative assistance fee. Government charges, if applicable, are separate."
+      },
+      "turnaround": null,
+      "is_featured": false,
+      "sort_order": 11,
+      "seo": {
+        "title": null,
+        "description": null
+      },
+      "updated_at": "2026-12-19T00:00:00Z",
+      "description": "Assistance with understanding ration card documentation.\n\nPrachaar will explain the relevant steps, confirm the documents needed and guide you through the process. This is sample service information for the website preview; the final requirements and fees will be confirmed by the team.",
+      "steps": [
+        {
+          "id": 111,
+          "title": "Tell us what you need",
+          "description": "Share a brief inquiry so we can understand your request.",
+          "sort_order": 1
+        },
+        {
+          "id": 112,
+          "title": "Confirm documents and price",
+          "description": "Our team will explain the sample checklist and confirm what is required.",
+          "sort_order": 2
+        },
+        {
+          "id": 113,
+          "title": "Get assistance",
+          "description": "The team helps you through the agreed process and explains the next steps.",
+          "sort_order": 3
+        }
+      ],
+      "required_documents": [
+        {
+          "id": 111,
+          "name": "Household details",
+          "note": null,
+          "group_name": null,
+          "sort_order": 1
+        },
+        {
+          "id": 112,
+          "name": "Address proof",
+          "note": null,
+          "group_name": null,
+          "sort_order": 2
+        },
+        {
+          "id": 113,
+          "name": "Relevant supporting documents",
+          "note": null,
+          "group_name": null,
+          "sort_order": 3
+        }
+      ],
+      "related_service_ids": [
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Railway Tickets",
+      "slug": "railway-tickets",
+      "path": "/services/travel/railway-tickets",
+      "category": {
+        "id": 4,
+        "name": "Travel",
+        "slug": "travel",
+        "path": "/services/travel"
+      },
+      "short_description": "Help with checking travel options and arranging railway tickets.",
+      "icon_key": "train",
+      "price": {
+        "type": "contact_us",
+        "amount": null,
+        "currency": "INR",
+        "unit": null,
+        "note": "Illustrative assistance fee. Government charges, if applicable, are separate."
+      },
+      "turnaround": null,
+      "is_featured": false,
+      "sort_order": 12,
+      "seo": {
+        "title": null,
+        "description": null
+      },
+      "updated_at": "2026-12-19T00:00:00Z",
+      "description": "Help with checking travel options and arranging railway tickets.\n\nPrachaar will explain the relevant steps, confirm the documents needed and guide you through the process. This is sample service information for the website preview; the final requirements and fees will be confirmed by the team.",
+      "steps": [
+        {
+          "id": 121,
+          "title": "Tell us what you need",
+          "description": "Share a brief inquiry so we can understand your request.",
+          "sort_order": 1
+        },
+        {
+          "id": 122,
+          "title": "Confirm documents and price",
+          "description": "Our team will explain the sample checklist and confirm what is required.",
+          "sort_order": 2
+        },
+        {
+          "id": 123,
+          "title": "Get assistance",
+          "description": "The team helps you through the agreed process and explains the next steps.",
+          "sort_order": 3
+        }
+      ],
+      "required_documents": [
+        {
+          "id": 121,
+          "name": "Travel dates",
+          "note": null,
+          "group_name": null,
+          "sort_order": 1
+        },
+        {
+          "id": 122,
+          "name": "Journey origin and destination",
+          "note": null,
+          "group_name": null,
+          "sort_order": 2
+        },
+        {
+          "id": 123,
+          "name": "Passenger details",
+          "note": null,
+          "group_name": null,
+          "sort_order": 3
+        }
+      ],
+      "related_service_ids": []
+    },
+    {
+      "id": 13,
+      "name": "Other Government Services",
+      "slug": "other-documentation",
+      "path": "/services/other-government-services/other-documentation",
+      "category": {
+        "id": 5,
+        "name": "Other Government Services",
+        "slug": "other-government-services",
+        "path": "/services/other-government-services"
+      },
+      "short_description": "Tell us which documentation service you need help with.",
+      "icon_key": "file",
+      "price": {
+        "type": "contact_us",
+        "amount": null,
+        "currency": "INR",
+        "unit": null,
+        "note": "Illustrative assistance fee. Government charges, if applicable, are separate."
+      },
+      "turnaround": null,
+      "is_featured": false,
+      "sort_order": 13,
+      "seo": {
+        "title": null,
+        "description": null
+      },
+      "updated_at": "2026-12-19T00:00:00Z",
+      "description": "Tell us which documentation service you need help with.\n\nPrachaar will explain the relevant steps, confirm the documents needed and guide you through the process. This is sample service information for the website preview; the final requirements and fees will be confirmed by the team.",
+      "steps": [
+        {
+          "id": 131,
+          "title": "Tell us what you need",
+          "description": "Share a brief inquiry so we can understand your request.",
+          "sort_order": 1
+        },
+        {
+          "id": 132,
+          "title": "Confirm documents and price",
+          "description": "Our team will explain the sample checklist and confirm what is required.",
+          "sort_order": 2
+        },
+        {
+          "id": 133,
+          "title": "Get assistance",
+          "description": "The team helps you through the agreed process and explains the next steps.",
+          "sort_order": 3
+        }
+      ],
+      "required_documents": [
+        {
+          "id": 131,
+          "name": "Description of required service",
+          "note": null,
+          "group_name": null,
+          "sort_order": 1
+        },
+        {
+          "id": 132,
+          "name": "Supporting paperwork if applicable",
+          "note": null,
+          "group_name": null,
+          "sort_order": 2
+        }
+      ],
+      "related_service_ids": []
+    }
+  ],
+  "faqs": [
+    {
+      "id": 1,
+      "question": "How much does a service cost?",
+      "answer": "Illustrative prices are shown on each service page. The final assistance fee and any applicable government charges will be confirmed before work starts.",
+      "category": null,
+      "service": null,
+      "sort_order": 1
+    },
+    {
+      "id": 2,
+      "question": "What documents do I need?",
+      "answer": "Each service has a sample checklist. Our team will confirm the current requirements before you proceed.",
+      "category": null,
+      "service": null,
+      "sort_order": 2
+    },
+    {
+      "id": 3,
+      "question": "Do I need to visit an office?",
+      "answer": "Contact the team to discuss whether a visit is needed for your particular service.",
+      "category": null,
+      "service": null,
+      "sort_order": 3
+    },
+    {
+      "id": 4,
+      "question": "Is Prachaar a government website?",
+      "answer": "Prachaar is a private documentation assistance service. It is independent of government bodies.",
+      "category": null,
+      "service": null,
+      "sort_order": 4
+    },
+    {
+      "id": 5,
+      "question": "Can you help me prepare a GST registration request?",
+      "answer": "We can guide you through the documentation checklist and discuss the next steps. The details on this website are demonstration content.",
+      "category": {
+        "id": 1,
+        "name": "GST Services",
+        "slug": "gst-services",
+        "path": "/services/gst-services"
+      },
+      "service": {
+        "id": 1,
+        "name": "GST Registration",
+        "path": "/services/gst-services/gst-registration"
+      },
+      "sort_order": 5
+    },
+    {
+      "id": 6,
+      "question": "Can I ask for help with a return?",
+      "answer": "Yes, choose GST Return Filing and describe the period you need help with.",
+      "category": {
+        "id": 1,
+        "name": "GST Services",
+        "slug": "gst-services",
+        "path": "/services/gst-services"
+      },
+      "service": {
+        "id": 2,
+        "name": "GST Return Filing",
+        "path": "/services/gst-services/gst-return-filing"
+      },
+      "sort_order": 6
+    },
+    {
+      "id": 7,
+      "question": "How can I update business information?",
+      "answer": "Choose GST Correction and discuss the details of the requested change with our team.",
+      "category": {
+        "id": 1,
+        "name": "GST Services",
+        "slug": "gst-services",
+        "path": "/services/gst-services"
+      },
+      "service": {
+        "id": 3,
+        "name": "GST Correction",
+        "path": "/services/gst-services/gst-correction"
+      },
+      "sort_order": 7
+    },
+    {
+      "id": 8,
+      "question": "Can I request help with MSME registration?",
+      "answer": "Our sample checklist explains the information you may need. Confirm the final steps with the team.",
+      "category": {
+        "id": 2,
+        "name": "Business Registration",
+        "slug": "business-registration",
+        "path": "/services/business-registration"
+      },
+      "service": {
+        "id": 4,
+        "name": "MSME Registration",
+        "path": "/services/business-registration/msme-registration"
+      },
+      "sort_order": 8
+    },
+    {
+      "id": 9,
+      "question": "What should I bring for FSSAI assistance?",
+      "answer": "Please review the illustrative checklist and contact the team for a confirmed list.",
+      "category": {
+        "id": 2,
+        "name": "Business Registration",
+        "slug": "business-registration",
+        "path": "/services/business-registration"
+      },
+      "service": {
+        "id": 5,
+        "name": "FSSAI Registration",
+        "path": "/services/business-registration/fssai-registration"
+      },
+      "sort_order": 9
+    },
+    {
+      "id": 10,
+      "question": "What if my shop registration details differ?",
+      "answer": "Describe your situation when you contact our team for guidance.",
+      "category": {
+        "id": 2,
+        "name": "Business Registration",
+        "slug": "business-registration",
+        "path": "/services/business-registration"
+      },
+      "service": {
+        "id": 6,
+        "name": "Shop Registration",
+        "path": "/services/business-registration/shop-registration"
+      },
+      "sort_order": 10
+    },
+    {
+      "id": 11,
+      "question": "How do I ask about a trade licence?",
+      "answer": "Use the inquiry form to describe your business activity briefly. Do not include identification numbers.",
+      "category": {
+        "id": 2,
+        "name": "Business Registration",
+        "slug": "business-registration",
+        "path": "/services/business-registration"
+      },
+      "service": {
+        "id": 7,
+        "name": "Trade Licence",
+        "path": "/services/business-registration/trade-licence"
+      },
+      "sort_order": 11
+    },
+    {
+      "id": 12,
+      "question": "Can I upload my identity documents here?",
+      "answer": "The website only provides inquiry forms. Please keep identity documents and numbers out of the form.",
+      "category": {
+        "id": 3,
+        "name": "Citizen Documentation",
+        "slug": "citizen-documentation",
+        "path": "/services/citizen-documentation"
+      },
+      "service": {
+        "id": 8,
+        "name": "Aadhaar Services",
+        "path": "/services/citizen-documentation/aadhaar-services"
+      },
+      "sort_order": 12
+    },
+    {
+      "id": 13,
+      "question": "Can I ask about correcting PAN details?",
+      "answer": "Select PAN Card and ask the team to explain the correction process.",
+      "category": {
+        "id": 3,
+        "name": "Citizen Documentation",
+        "slug": "citizen-documentation",
+        "path": "/services/citizen-documentation"
+      },
+      "service": {
+        "id": 9,
+        "name": "PAN Card",
+        "path": "/services/citizen-documentation/pan-card"
+      },
+      "sort_order": 13
+    },
+    {
+      "id": 14,
+      "question": "Can I ask about updating voter information?",
+      "answer": "Use the inquiry form to outline the type of help you need.",
+      "category": {
+        "id": 3,
+        "name": "Citizen Documentation",
+        "slug": "citizen-documentation",
+        "path": "/services/citizen-documentation"
+      },
+      "service": {
+        "id": 10,
+        "name": "Voter ID",
+        "path": "/services/citizen-documentation/voter-id"
+      },
+      "sort_order": 14
+    },
+    {
+      "id": 15,
+      "question": "Can I ask about household documentation?",
+      "answer": "Our team can discuss your ration card assistance request.",
+      "category": {
+        "id": 3,
+        "name": "Citizen Documentation",
+        "slug": "citizen-documentation",
+        "path": "/services/citizen-documentation"
+      },
+      "service": {
+        "id": 11,
+        "name": "Ration Card",
+        "path": "/services/citizen-documentation/ration-card"
+      },
+      "sort_order": 15
+    },
+    {
+      "id": 16,
+      "question": "How can I inquire about a railway journey?",
+      "answer": "Share the approximate travel dates and route in your inquiry, without any sensitive passenger information.",
+      "category": {
+        "id": 4,
+        "name": "Travel",
+        "slug": "travel",
+        "path": "/services/travel"
+      },
+      "service": {
+        "id": 12,
+        "name": "Railway Tickets",
+        "path": "/services/travel/railway-tickets"
+      },
+      "sort_order": 16
+    },
+    {
+      "id": 17,
+      "question": "What if my service is not listed?",
+      "answer": "Select Other Government Services or use the general contact form.",
+      "category": {
+        "id": 5,
+        "name": "Other Government Services",
+        "slug": "other-government-services",
+        "path": "/services/other-government-services"
+      },
+      "service": {
+        "id": 13,
+        "name": "Other Government Services",
+        "path": "/services/other-government-services/other-documentation"
+      },
+      "sort_order": 17
+    }
+  ],
+  "blogs": [
+    {
+      "id": 1,
+      "title": "Getting started with GST registration",
+      "slug": "getting-started-with-gst-registration",
+      "path": "/blog/getting-started-with-gst-registration",
+      "excerpt": "A simple introduction to preparing your business information before asking for GST registration assistance.",
+      "author_name": "Prachaar",
+      "featured_image": null,
+      "published_at": "2026-12-19T00:00:00Z",
+      "seo": {
+        "title": null,
+        "description": null
+      },
+      "updated_at": "2026-12-19T00:00:00Z",
+      "content": "A simple introduction to preparing your business information before asking for GST registration assistance.\n\nStart with a clear description of your business or service request. Keep your records organized and confirm the exact requirements with the team before sharing any paperwork.\n\nThis article contains sample information for the Prachaar website preview. Rules, documents, timelines and charges must be confirmed before proceeding. You can use the service inquiry form to ask for guidance. Do not share identity numbers or documents in the inquiry form.",
+      "related_service_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Preparing for MSME registration",
+      "slug": "preparing-for-msme-registration",
+      "path": "/blog/preparing-for-msme-registration",
+      "excerpt": "Organize your business details and discuss what to prepare with the team.",
+      "author_name": "Prachaar",
+      "featured_image": null,
+      "published_at": "2026-12-19T00:00:00Z",
+      "seo": {
+        "title": null,
+        "description": null
+      },
+      "updated_at": "2026-12-19T00:00:00Z",
+      "content": "Organize your business details and discuss what to prepare with the team.\n\nStart with a clear description of your business or service request. Keep your records organized and confirm the exact requirements with the team before sharing any paperwork.\n\nThis article contains sample information for the Prachaar website preview. Rules, documents, timelines and charges must be confirmed before proceeding. You can use the service inquiry form to ask for guidance. Do not share identity numbers or documents in the inquiry form.",
+      "related_service_ids": [
+        4
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Preparing your food business documentation",
+      "slug": "food-business-documentation",
+      "path": "/blog/food-business-documentation",
+      "excerpt": "An illustrative checklist to help plan your FSSAI assistance inquiry.",
+      "author_name": "Prachaar",
+      "featured_image": null,
+      "published_at": "2026-12-19T00:00:00Z",
+      "seo": {
+        "title": null,
+        "description": null
+      },
+      "updated_at": "2026-12-19T00:00:00Z",
+      "content": "An illustrative checklist to help plan your FSSAI assistance inquiry.\n\nStart with a clear description of your business or service request. Keep your records organized and confirm the exact requirements with the team before sharing any paperwork.\n\nThis article contains sample information for the Prachaar website preview. Rules, documents, timelines and charges must be confirmed before proceeding. You can use the service inquiry form to ask for guidance. Do not share identity numbers or documents in the inquiry form.",
+      "related_service_ids": [
+        5
+      ]
+    }
+  ],
+  "legal_pages": [
+    {
+      "slug": "privacy-policy",
+      "title": "Privacy Policy",
+      "content": "This sample privacy policy explains the intended inquiry process. The public form will ask for basic contact information, service requirements and consent. Please never enter Aadhaar or PAN numbers or upload personal documents.\n\nDuring this website preview, form submissions are simulated. No information entered into a demonstration form is sent to Prachaar.\n\nThe final privacy policy, retention terms and contact arrangements will be supplied before launch.",
+      "path": "/privacy-policy",
+      "version": 1,
+      "seo": {
+        "title": null,
+        "description": null
+      },
+      "updated_at": "2026-12-19T00:00:00Z"
+    },
+    {
+      "slug": "terms-and-conditions",
+      "title": "Terms and Conditions",
+      "content": "This website preview provides illustrative service information and sample prices. Any actual service scope, fee and delivery arrangement will be confirmed directly by Prachaar before work begins.\n\nThe demonstration forms do not create service orders, bookings or applications. The final terms will be reviewed and supplied before launch.",
+      "path": "/terms-and-conditions",
+      "version": 1,
+      "seo": {
+        "title": null,
+        "description": null
+      },
+      "updated_at": "2026-12-19T00:00:00Z"
+    },
+    {
+      "slug": "disclaimer",
+      "title": "Disclaimer",
+      "content": "Prachaar is a private documentation assistance service and is independent of government bodies. All displayed prices, service details, reviews, experience and other business information are illustrative examples.\n\nThis website does not submit government applications or issue official documents. Confirm current requirements and charges before proceeding.",
+      "path": "/disclaimer",
+      "version": 1,
+      "seo": {
+        "title": null,
+        "description": null
+      },
+      "updated_at": "2026-12-19T00:00:00Z"
+    }
+  ]
+}

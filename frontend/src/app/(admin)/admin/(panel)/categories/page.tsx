@@ -1,0 +1,11 @@
+import { Suspense } from "react";
+import { CategoryList } from "@/components/admin/CategoriesModule";
+
+// useSearchParams needs a Suspense boundary.
+export default function Page() {
+  return (
+    <Suspense fallback={<p className="admin-muted">Loading…</p>}>
+      <CategoryList />
+    </Suspense>
+  );
+}

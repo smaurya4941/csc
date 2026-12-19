@@ -1,0 +1,47 @@
+# Dependencies
+node_modules/
+vendor/
+
+# Build artifacts
+.next/
+out/
+build/
+dist/
+*.tsbuildinfo
+next-env.d.ts
+
+# Local environment files (never commit real credentials)
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+backend/storage/logs/*
+!backend/storage/logs/.gitignore
+
+# Laravel runtime / local data
+backend/public/hot
+backend/public/storage
+backend/storage/*.key
+backend/storage/pail
+backend/database/*.sqlite
+backend/.phpunit.result.cache
+
+# Secrets and keys
+*.pem
+*.key
+*.p12
+*.pfx
+auth.json
+
+# Temporary and OS/editor files
+*.tmp
+*.temp
+*.bak
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.claude/
