@@ -16,7 +16,7 @@ class ResolveRedirectRequest extends FormRequest
     {
         return [
             'path' => ['required', 'string', 'max:360', function (string $attribute, mixed $value, \Closure $fail) {
-                if (PublicPath::normalize((string) $value) === null) {
+                if (is_string($value) && PublicPath::normalize($value) === null) {
                     $fail('The path must be a relative website path.');
                 }
             }],

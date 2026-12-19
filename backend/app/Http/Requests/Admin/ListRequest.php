@@ -25,8 +25,8 @@ class ListRequest extends FormRequest
             'category_id' => ['sometimes', 'integer', 'min:1'],
             'service_id' => ['sometimes', 'integer', 'min:1'],
             'status' => ['sometimes', 'string', Rule::in([...Inquiry::STATUSES, 'draft', 'published'])],
-            'date_from' => ['sometimes', 'date_format:Y-m-d'],
-            'date_to' => ['sometimes', 'date_format:Y-m-d', 'after_or_equal:date_from'],
+            'date_from' => ['sometimes', 'bail', 'string', 'date_format:Y-m-d'],
+            'date_to' => ['sometimes', 'bail', 'string', 'date_format:Y-m-d', 'after_or_equal:date_from'],
         ];
     }
 

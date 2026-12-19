@@ -30,9 +30,10 @@ class AppServiceProvider extends ServiceProvider
             return response()->json(['message' => $message], 429, $headers);
         };
 
-        RateLimiter::for('public-api', fn (Request $request) => Limit::perMinute(
-            (int) config('prachaar.public_api.rate_limit')
-        )->by($request->ip())->response($tooMany('Too many requests. Please try again shortly.')));
+        RateLimiter::for('public-api', fn (Request $request) => in_array($request->ip(), config('prachaar.public_api.unthrottled_ips'), true)
+            ? Limit::none()
+            : Limit::perMinute((int) config('prachaar.public_api.rate_limit'))
+                ->by($request->ip())->response($tooMany('Too many requests. Please try again shortly.')));
 
         // Login: 5/min per normalised email + IP, and 20/min per IP.
         RateLimiter::for('admin-login', fn (Request $request) => [

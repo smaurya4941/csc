@@ -6,7 +6,11 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "test:quality": "node --test tests/site-quality.test.mjs",
+    "test:admin-flow": "node --test tests/admin-flow.test.mjs",
+    "test:browser": "node --test tests/browser-smoke.test.mjs",
+    "test:all": "npm run test:quality && npm run test:browser"
   },
   "dependencies": {
     "framer-motion": "^15.0.3",

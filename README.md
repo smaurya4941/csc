@@ -70,7 +70,7 @@ Copy-Item .env.example .env.local
 | File | Purpose |
 | --- | --- |
 | `frontend/.env.local` | `NEXT_PUBLIC_API_BASE_URL=http://localhost:8000/api`, `NEXT_PUBLIC_SITE_URL=http://localhost:3000` (optional local default for canonical URLs) |
-| `backend/.env` | App key, MySQL credentials, `FRONTEND_URL` (CORS), `SANCTUM_STATEFUL_DOMAINS` |
+| `backend/.env` | App key, MySQL credentials, `FRONTEND_URL` (CORS), `SANCTUM_STATEFUL_DOMAINS`; production also `TRUSTED_PROXIES` and `PUBLIC_API_UNTHROTTLED_IPS` (see `.env.example`) |
 
 Only `.env.example` files are tracked. Session and cache use files and the queue is `sync`, so the app stays light and `/api/health` does not depend on the database.
 
@@ -89,6 +89,15 @@ npm run dev
 ```
 
 Other frontend commands: `npm run lint`, `npm run build`.
+
+## Testing and quality checks (Phase 11)
+
+```powershell
+cd backend;  php artisan test; vendor/bin/pint --test; composer audit
+cd frontend; npm run lint; npx tsc --noEmit; npm audit
+```
+
+Site-level suites (`npm run test:quality`, `test:admin-flow`, `test:browser`) run against a started production build and API; the pre-launch audit is `php artisan app:preflight`. Full instructions, results and the security review are in `docs/phases/PHASE_11_TESTING_SECURITY_OPTIMIZATION.md`.
 
 ## Health-check endpoint
 
@@ -113,3 +122,4 @@ Admin panel (Phases 9–10, `docs/phases/PHASE_10_ADMIN_MANAGEMENT_MODULES.md`; 
 - [Database schema and ERD](docs/database/DATABASE_SCHEMA.md)
 - [REST API specification](docs/api/API_SPECIFICATION.md)
 - [Phase 6 public UI implementation](docs/phases/PHASE_06_PUBLIC_WEBSITE_UI.md)
+- [Phase 11 testing, security and optimization](docs/phases/PHASE_11_TESTING_SECURITY_OPTIMIZATION.md)

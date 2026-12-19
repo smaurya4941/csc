@@ -38,7 +38,7 @@ class StoreInquiryRequest extends FormRequest
             'city' => ['nullable', 'string', 'max:100', new NoIdentityNumbers],
             'message' => [$this->input('type') === Inquiry::TYPE_GENERAL ? 'required' : 'nullable', 'string', 'max:1000', new NoIdentityNumbers],
             'source_path' => ['required', 'string', 'max:360', function (string $attribute, mixed $value, Closure $fail) {
-                if (PublicPath::normalize((string) $value) === null) {
+                if (is_string($value) && PublicPath::normalize($value) === null) {
                     $fail('The source page is not valid.');
                 }
             }],

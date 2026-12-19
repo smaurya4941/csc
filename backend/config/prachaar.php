@@ -12,6 +12,10 @@ return [
         'rate_limit' => (int) env('PUBLIC_API_RATE_LIMIT', 120),
         // Browser/CDN cache lifetime for public GET responses (0 disables caching).
         'cache_seconds' => (int) env('PUBLIC_API_CACHE_SECONDS', 60),
+        // Server-to-server callers exempt from the read limiter, e.g. the Next.js server whose
+        // server-side rendering makes every API read from one IP. Exact IPs only (comma
+        // separated); never use wildcards. Inquiry submission stays throttled for everyone.
+        'unthrottled_ips' => array_values(array_filter(array_map('trim', explode(',', (string) env('PUBLIC_API_UNTHROTTLED_IPS', ''))))),
     ],
 
     /*

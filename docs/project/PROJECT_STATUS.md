@@ -14,7 +14,8 @@ _Last updated: 2026-12-20_
 - Phase 8 (inquiry system and complete frontend integration): **approved by the owner on 2026-12-20**. See `docs/phases/PHASE_08_INQUIRY_SYSTEM_AND_INTEGRATION.md`. Delivers Milestone 1 scope.
 - Phase 9 (admin authentication and dashboard foundation): **approved by the owner**. See `docs/phases/PHASE_09_ADMIN_AUTH_AND_DASHBOARD.md`.
 - Phase 10 (admin management modules): **approved by the owner**. Milestone 2 (functional custom admin panel) reached. See `docs/phases/PHASE_10_ADMIN_MANAGEMENT_MODULES.md`.
-- Phases 11–12: not started.
+- Phase 11 (testing, security and optimization): **implemented; awaiting owner review.** See `docs/phases/PHASE_11_TESTING_SECURITY_OPTIMIZATION.md`.
+- Phase 12: not started.
 
 ## Completed technical setup
 - Monorepo at project root with a single Git repository (no commits made yet).
@@ -54,8 +55,12 @@ _Last updated: 2026-12-20_
 - Admin APIs and screens for categories, services (pricing, steps, documents, related services), FAQs, blog posts, legal pages, website settings, media library and inquiry handling (status workflow, internal notes); `inquiry_notes` table.
 - 157 backend tests (MariaDB), ESLint/tsc/build clean, and a real-browser walkthrough of all modules passed.
 
+## Phase 11 deliverables
+- Test report and fixes: five defects fixed (three HTTP 500s on malformed input, missing private headers on admin 401/403/429, soft-404/redirect status for catalogue URLs). Security headers and CSP on API and site, trusted-proxy support, public-read limiter allowlist for the Next.js server, `php artisan app:preflight` production audit, on-demand animation loading (homepage JS −16%).
+- 186 backend tests (MariaDB all pass; SQLite 177 + 9 skipped), plus zero-dependency frontend suites (`npm run test:quality`, `test:admin-flow`, `test:browser`) verified against a production build and a production-mode API; ESLint/tsc/Pint/audits clean. No new packages, endpoints or tables.
+
 ## Pending requirements
-- Phase 11 (testing, security and performance review) awaits the owner's instruction. Run `php artisan storage:link` once per environment for uploaded images.
+- Phase 12 (production deployment and launch) awaits the owner's instruction. Before go-live run `php artisan app:preflight`, set `TRUSTED_PROXIES` and `PUBLIC_API_UNTHROTTLED_IPS`, and build the frontend from a clean `.next`. Run `php artisan storage:link` once per environment for uploaded images.
 - Owner review and approval of the Phase 6 public UI.
 - Real business data and production decisions listed under "Business content and launch details to supply" in PROJECT_CONTEXT.md. These do not block the approved dummy/default development scope.
 
@@ -67,10 +72,11 @@ _Last updated: 2026-12-20_
 - Framework migrations and the Phase 7 business tables are applied to `csc_db`, seeded with the dummy catalogue (`php artisan migrate --seed`). Inquiry/notes tables and `users.is_admin` arrive in Phases 8–10.
 - The current website and HTML preview contain dummy business data. Contact actions still require real contact data.
 - Phase 4 documentation checks passed for Markdown links, code fences and JSON examples. Implementation and database constraint/API behavior tests are pending Phases 7–11.
-- The custom not-found UI works; Next.js can return HTTP 200 on the first streamed request for an unknown dynamic route. Review HTTP status handling during integrated routing and SEO QA.
+- HTTP status handling (resolved in Phase 11): `frontend/src/proxy.ts` returns real 404/308 for catalogue URLs and fails open if the API is unavailable. Public-site updates appear within about a minute; deploy from a clean `.next` so a build does not embed older cache entries.
+- The PHP built-in server is single-threaded; slow responses during local testing can make the proxy fail open. Use PHP-FPM or equivalent in production.
 
 ## Next approved action
-Phases 1–10 are approved (Milestone 2 reached). Phase 11 (testing, security and performance review) starts only on the owner's instruction.
+Phases 1–10 are approved (Milestone 2 reached). Phase 11 awaits the owner's review. Phase 12 (production deployment and launch) starts only on the owner's instruction.
 
 ## Standing decisions from the owner
 - Company name is **Prachaar**.

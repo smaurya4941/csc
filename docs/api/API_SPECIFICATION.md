@@ -42,6 +42,10 @@ Laravel's standard validation format is used, including nested fields (`steps.0.
 }
 ```
 
+### Response headers and limits (Phase 11)
+
+Every response carries `X-Content-Type-Options: nosniff`, `X-Frame-Options: DENY`, `Referrer-Policy: no-referrer` and a restrictive `Permissions-Policy`; `/api/*` responses also carry `Content-Security-Policy: default-src 'none'; frame-ancestors 'none'`, and HTTPS requests in production add `Strict-Transport-Security`. All `/api/admin/*` responses, **including 401, 403 and 429**, are `Cache-Control: no-store, private` with `X-Robots-Tag: noindex, nofollow`. Malformed or wrong-typed input (arrays, objects, NUL bytes, oversized values) always yields a 4xx validation response, never a 5xx. Public read endpoints are limited per client IP (`PUBLIC_API_RATE_LIMIT`); exact server IPs listed in `PUBLIC_API_UNTHROTTLED_IPS` (the Next.js server) are exempt from that limiter only. `TRUSTED_PROXIES` controls which proxies may supply `X-Forwarded-For`/`-Proto`.
+
 ## 2. Public endpoints
 
 All public endpoints allow anonymous access. Public reads use an explicit public resource mapper and publication rules. They must never expose draft/private content, inquiry details, admin user information, storage internals or authentication configuration.
